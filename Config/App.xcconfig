@@ -1,0 +1,11 @@
+// Build settings you may want to change for your own build.
+// Put your own values, such as your Apple Team ID, in Config/Local.xcconfig: git ignores it,
+// and anything set there overrides what is set here.
+
+// The app's bundle id, also the APNs topic your server sends pushes to.
+APP_BUNDLE_ID = com.amigoer.agenticinbox
+
+// Set DEVELOPMENT_TEAM in Local.xcconfig to sign for a device; the simulator needs none.
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
